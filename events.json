@@ -260,36 +260,6 @@
         "startHijriMonth": 11
     },
     {
-        "id": "ev_p_6a4f858e240bd",
-        "label": "Puasa Ayyamul Bidh (13)",
-        "type": "MONTHLY_HIJRI",
-        "startYear": 2024,
-        "startMonth": 0,
-        "startDay": 0,
-        "startHijriDay": 13,
-        "startHijriMonth": 0
-    },
-    {
-        "id": "ev_p_6a4f858e244bd",
-        "label": "Puasa Ayyamul Bidh (14)",
-        "type": "MONTHLY_HIJRI",
-        "startYear": 2024,
-        "startMonth": 0,
-        "startDay": 0,
-        "startHijriDay": 14,
-        "startHijriMonth": 0
-    },
-    {
-        "id": "ev_p_6a4f858e248ee",
-        "label": "Puasa Ayyamul Bidh (15)",
-        "type": "MONTHLY_HIJRI",
-        "startYear": 2024,
-        "startMonth": 0,
-        "startDay": 0,
-        "startHijriDay": 15,
-        "startHijriMonth": 0
-    },
-    {
         "id": "ev_p_6a4f858e24d9c",
         "label": "Puasa Tasu'a",
         "type": "YEARLY_HIJRI",
@@ -330,23 +300,36 @@
         "startHijriMonth": 9
     },
     {
-        "id": "ev_s_6a4f858e25e35",
-        "label": "Ngaos Selapan (Sabtu Pon)",
+        "id": "ev_6a523118259dd",
+        "label": "Ngaos Selapan",
         "type": "SELAPANAN",
-        "startYear": 2024,
-        "startMonth": 5,
-        "startDay": 22,
-        "startHijriDay": -1,
-        "startHijriMonth": 0
-    },
-    {
-        "id": "ev_s_6a4f858e26242",
-        "label": "Ngaos Giliran Alumni (Kamis Wage)",
-        "type": "SELAPANAN",
-        "startYear": 2024,
+        "startYear": 2026,
         "startMonth": 5,
         "startDay": 20,
-        "startHijriDay": -1,
-        "startHijriMonth": 0
+        "startHijriDay": 5,
+        "startHijriMonth": 0,
+        "exceptions": []
+    },
+    {
+        "id": "ev_6a52313014a57",
+        "label": "Ngaos Giliran",
+        "type": "SELAPANAN",
+        "startYear": 2026,
+        "startMonth": 6,
+        "startDay": 30,
+        "startHijriDay": 2,
+        "startHijriMonth": 1,
+        "exceptions": []
+    },
+    {
+        "id": "ev_6a5287f6aaee0",
+        "label": "Puasa Ayyamul Bidh",
+        "type": "MONTHLY_HIJRI",
+        "startYear": 2026,
+        "startMonth": 6,
+        "startDay": 27,
+        "startHijriDay": 13,
+        "startHijriMonth": 1,
+        "exceptions": []
     }
 ]
