@@ -42,20 +42,9 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         if ($titleName) $msgText .= " " . $titleName;
         if ($queryName) $msgText .= " " . $queryName;
 
-        $notifyUrl = 'https://tahajjud.quizb.my.id/api_notify.php';
-        $postData = http_build_query([
-            'secret' => 'QUIZB_NOTIFY_SECRET_99',
-            'message' => $msgText
-        ]);
-        
-        $ch = curl_init($notifyUrl);
-        curl_setopt($ch, CURLOPT_TIMEOUT, 3);
-        curl_setopt($ch, CURLOPT_POST, 1);
-        curl_setopt($ch, CURLOPT_POSTFIELDS, $postData);
-        curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
-        curl_exec($ch);
-        curl_close($ch);
-        
+        require_once __DIR__ . '/app/Core/AdminNotify.php';
+        \App\Core\AdminNotify::sendLater(mb_substr((string)$msgText, 0, 300));
+
         echo json_encode(['status' => 'success']);
     } else {
         http_response_code(400);
